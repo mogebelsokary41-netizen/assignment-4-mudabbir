@@ -1,0 +1,247 @@
+@media (max-width: 1100px) {
+    body {
+        grid-template-columns: 75% 25%;
+    }
+    .side-bar {
+        width: 25%;
+    }
+    .one,
+    .two,
+    .three,
+    .transactions-section,
+    .four,
+    .five {
+        width: 94%;
+    }
+    .two {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .three,
+    .four,
+    .five {
+        grid-template-columns: 1fr;
+    }
+    .chart-box,
+    .activities-box,
+    .bills-box,
+    .account-box {
+        min-height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        grid-template-columns: 1fr;
+    }
+    .side-bar {
+        position: relative;
+        grid-column: 1;
+        grid-row: 1;
+        width: 100%;
+        height: auto;
+        overflow: visible;
+    }
+    .logo {
+        justify-content: center;
+    }
+    .side-bar ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .side-bar li {
+        padding: 10px;
+        font-size: 14px;
+    }
+    .egraat {
+        padding: 10px;
+    }
+    .one {
+        grid-column: 1;
+        grid-row: 2;
+        width: 95%;
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px;
+    }
+    .nav-right,
+    .nav-left {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .two {
+        grid-column: 1;
+        grid-row: 3;
+        width: 95%;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+    .boxes {
+        padding: 25px 10px;
+    }
+    .boxes h2 {
+        font-size: 27px;
+    }
+    .three {
+        grid-column: 1;
+        grid-row: 4;
+        width: 95%;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    .chart-box,
+    .activities-box {
+        padding: 20px;
+    }
+    .chart {
+        gap: 10px;
+        margin-top: 60px;
+    }
+    .bars {
+        gap: 4px;
+    }
+    .income,
+    .expense {
+        width: 18px;
+    }
+    .transactions-section {
+        grid-column: 1;
+        grid-row: 5;
+        width: 95%;
+        padding: 20px;
+    }
+    .four {
+        grid-column: 1;
+        grid-row: 6;
+        width: 95%;
+        grid-template-columns: 1fr;
+    }
+    .five {
+        grid-column: 1;
+        grid-row: 7;
+        width: 95%;
+        grid-template-columns: 1fr;
+    }
+    .budget-box,
+    .payment-box {
+        grid-column: 1;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo h1 {
+        font-size: 28px;
+    }
+    .side-bar li {
+        font-size: 12px;
+        padding: 8px;
+        gap: 5px;
+    }
+    .one {
+        justify-content: center;
+    }
+    .brand-text h1 {
+        font-size: 19px;
+    }
+    .brand-text p {
+        font-size: 11px;
+    }
+    .status-badge {
+        font-size: 11px;
+        padding: 6px 9px;
+    }
+    .profile-card {
+        padding: 5px;
+        gap: 6px;
+    }
+    .profile-info {
+        display: none;
+    }
+    .two {
+        grid-template-columns: 1fr;
+    }
+    .boxes h2 {
+        font-size: 30px;
+    }
+    .box-header h2,
+    .activities-box h2,
+    .section-header h2,
+    .transactions-header h2 {
+        font-size: 19px;
+    }
+    .chart-box,
+    .activities-box,
+    .bills-box,
+    .account-box {
+        padding: 15px;
+    }
+    .chart-legend {
+        gap: 12px;
+        font-size: 12px;
+    }
+    .chart {
+        gap: 5px;
+    }
+    .income,
+    .expense {
+        width: 13px;
+    }
+    .activity {
+        padding: 12px;
+        gap: 8px;
+    }
+    activity h3 {
+        font-size: 15px;
+    }
+    .activity p {
+        font-size: 12px;
+    }
+    .bills-total {
+        font-size: 32px;
+    }
+    .bills-grid {
+        gap: 10px;
+    }
+    .bill-card {
+        padding: 15px 5px;
+    }
+    .account-card {
+        padding: 12px;
+        gap: 8px;
+    }
+    .account-info {
+        gap: 8px;
+    }
+    .account-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+    }
+    .account-info h3 {
+        font-size: 15px;
+    }
+    .account-info p {
+        font-size: 11px;
+    }
+    .account-balance,
+    .account-debt {
+        font-size: 14px;
+    }
+    .budget-box,
+    .payment-box {
+        padding: 15px;
+    }
+    .budget-overview {
+        padding: 12px;
+        gap: 8px;
+    }
+    .budget-overview h2 {
+        font-size: 19px;
+    }
+    .payment-card {
+        padding: 15px;
+    }
+    .transactions-header {
+        gap: 10px;
+    }
+}
